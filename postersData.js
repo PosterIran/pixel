@@ -33,7 +33,7 @@
             ]},
             4: { name: "سایز ۷۰×۵۰ یکروچاپ", images: [
                 { filename: "الفبای فارسی شکل دار.webp", name: "الفبای فارسی شکل دار", price: 700000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
-                { filename: "جدول دوستی.webp", name: "جدول دوستی", price: 700000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
+                { filename: "جدول دوستی.webp", name: "جدول دوستی", price: 700000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: true },
                 { filename: "جدول ضرب.webp", name: "جدول ضرب", price: 700000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
                 { filename: "اعداد 1 تا 100.webp", name: "اعداد یک تا صد", price: 700000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
             ]},
