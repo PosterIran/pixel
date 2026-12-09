@@ -1940,11 +1940,11 @@ function check70x50MinimumOrder(platform) {
         }
     });
     
-    if (total70x50Qty > 0 && total70x50Qty < 200) {
-        const remainingQty = 200 - total70x50Qty;
+    if (total70x50Qty > 0 && total70x50Qty < 160) {
+        const remainingQty = 160 - total70x50Qty;
         showCustomConfirm(
             "حداقل تعداد سفارش رعایت نشده",
-            `مجموع سفارش شما از دو گروه سایز ۷۰×۵۰ در حال حاضر ${toPersianDigits(total70x50Qty)} عدد است. برای ثبت سفارش، مجموع این دو گروه باید حداقل ۲۰۰ عدد باشد. لطفاً ${toPersianDigits(remainingQty)} عدد دیگر اضافه کنید، یا تمام محصولات این دو گروه را حذف کنید و سفارش را ادامه دهید.`,
+            `مجموع سفارش شما از دو گروه سایز ۷۰×۵۰ در حال حاضر ${toPersianDigits(total70x50Qty)} عدد است. برای ثبت سفارش، مجموع این دو گروه باید حداقل ۱۶۰ عدد باشد. لطفاً ${toPersianDigits(remainingQty)} عدد دیگر اضافه کنید، یا تمام محصولات این دو گروه را حذف کنید و سفارش را ادامه دهید.`,
             () => {
                 Object.keys(cart).forEach(productId => {
                     const item = cart[productId];
