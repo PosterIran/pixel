@@ -47,7 +47,7 @@
                 { filename: "جدول تناوبی عناصر.webp", name: "جدول تناوبی عناصر", price: 900000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
                 { filename: "محیط و مساحت اشکال هندسی.webp", name: "محیط و مساحت اشکال هندسی", price: 900000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
                 { filename: "نقشـه ایـران.webp", name: "نقشـه ایـران", price: 900000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
-                { filename: "نقشـه جهـان.webp", name: "نقشـه جهـان" , price: 900000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
+                { filename: "نقشـه جهـان.webp", name: "نقشـه جهـان" , price: 900000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: true },
                 { filename: "آناتـومی بـدن انسـان.webp", name: "آناتـومی بـدن انسـان", price: 900000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
                 { filename: "بـدن من.webp", name: "بـدن من", price: 900000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
                 { filename: "برنامه هفتگی.webp", name: "برنامه هفتگی", price: 900000, allowedQuantities: [0, 20, 30, 50, 100, 200, 300, 400, 500], outOfStock: false },
